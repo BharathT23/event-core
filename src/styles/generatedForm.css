@@ -1,0 +1,806 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+html,
+body,
+#root{
+
+    width:100%;
+
+    height:100%;
+
+}
+.generated-page{
+
+    width:100vw;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:35px;
+
+    background:url("../assets/images/background.jpg");
+    background-size:cover;
+    background-position:center;
+
+}
+.generated-page{
+    overflow: hidden;
+}
+.generated-container{
+
+    vertical-align: auto;
+
+    width:90%;
+
+    max-width:1450px;
+
+    height:84vh;
+
+    display:flex;
+
+    overflow:hidden;
+
+    border-radius:25px;
+
+    background:#eef3fb;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.25);
+
+}
+
+.business-card{
+
+    width:45%;
+
+    height:100%;
+
+    padding: 40px;
+
+    overflow-y:auto;
+
+    background: linear-gradient(180deg,#2b3270,#373d88);
+
+    color: #fff;
+}
+
+.generated-card{
+
+    width:55%;
+
+    height:100%;
+
+    padding:35px;
+
+    overflow-y:auto;
+
+    background:#ffffff;
+
+}
+
+.business-card h2,
+.generated-card h2{
+
+    color:#4b32b8;
+
+    margin-bottom:25px;
+
+}
+
+.info-item{
+
+    margin-bottom:22px;
+
+}
+
+.info-item strong{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    color:#333;
+
+}
+
+.info-item p{
+
+    color:#666;
+
+    line-height:1.6;
+
+}
+.form-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+    margin-bottom:20px;
+
+}
+
+.form-group label{
+
+    font-size:15px;
+
+    font-weight:600;
+
+    color:#444;
+
+    margin-bottom:8px;
+
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select{
+
+    width:100%;
+
+    padding:12px 14px;
+
+    border:1px solid #d9d9d9;
+
+    border-radius:10px;
+
+    font-size:15px;
+
+    outline:none;
+
+    transition:.3s;
+
+    background:#fafbff;
+
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus{
+
+    border-color:#5b3df5;
+
+    box-shadow:0 0 8px rgba(91,61,245,.2);
+
+}
+
+.form-group textarea{
+
+    resize:none;
+
+    min-height:110px;
+
+}
+
+
+.checkbox-group{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    margin-bottom:20px;
+
+    font-size:15px;
+
+}
+
+.tags{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+}
+
+.tags span{
+
+    background:#5b3df5;
+
+    color:white;
+
+    padding:8px 14px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:500;
+
+}
+
+
+.range-values{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    font-size:12px;
+
+    color:#666;
+
+    margin-top:5px;
+
+}
+.submit-btn{
+
+    width:100%;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:10px;
+
+    margin-top:25px;
+
+    background:linear-gradient(135deg,#5b3df5,#6d5ef8);
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.submit-btn:hover{
+
+    transform:translateY(-2px);
+
+    color: #373d88;
+
+    box-shadow:0 12px 25px rgba(91,61,245,.3);
+
+}
+
+.business-users{
+    margin-top:25px;
+}
+
+.business-users h4{
+    margin-bottom:12px;
+    color:#2c2c2c;
+}
+
+.user-chip{
+
+    display:inline-block;
+
+    padding:8px 14px;
+
+    margin:5px;
+
+    border-radius:25px;
+
+    background:#ede9fe;
+
+    color:#5b3df5;
+
+    font-weight:600;
+
+    font-size:14px;
+
+}
+
+.business-card::-webkit-scrollbar,
+.generated-card::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+.business-card::-webkit-scrollbar-track,
+.generated-card::-webkit-scrollbar-track{
+
+    background:#ececec;
+
+    border-radius:10px;
+
+}
+
+.business-card::-webkit-scrollbar-thumb,
+.generated-card::-webkit-scrollbar-thumb{
+
+    background:white;
+
+    border-radius:10px;
+
+}
+.back-btn{
+    color: black;
+    border-radius: 18px;
+    border: 0 solid;
+    padding: 3px;
+    padding-right: 10px;
+    margin-bottom: 8px;
+    margin-top: 1px;
+}
+.business-title{
+    font-weight: 900;
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+.business-desc{
+    font-size: 18px;
+    margin-top: 6px;
+}
+.info-block{
+    margin-top: 16px;
+    font-size: 20px;
+}
+.business-users{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.user-chip{
+    padding: 8px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+.stats h2{
+    margin-bottom: 0;
+    margin-top: 20px;
+}
+.generated-card h1{
+    margin-bottom: 7px;
+    color: #373d88;
+}
+.generated-subtitle{
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+.stats h2{
+    color: orange;
+} 
+/* ===== 2-COLUMN PROFESSIONAL FORM LAYOUT ===== */
+
+.generated-fields-grid {
+    display: grid;
+    column-gap: 16px;
+    row-gap: 14px;
+    width: 100%;
+}
+/* ===============================
+   FEW FIELDS: 1 FIELD PER ROW
+================================ */
+
+.generated-fields-grid.few-fields {
+    grid-template-columns: 1fr;
+}
+
+
+/* ===============================
+   MANY FIELDS: 2 FIELDS PER ROW
+================================ */
+
+.generated-fields-grid.many-fields {
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+}
+
+.generated-fields-grid .form-group {
+    width: 100%;
+    min-width: 0;
+    margin-bottom: 0 !important;
+}
+
+.generated-fields-grid .form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.generated-fields-grid .form-group input,
+.generated-fields-grid .form-group select {
+    width: 100%;
+    height: 42px;
+}
+
+/* Description/address type fields take full row */
+.generated-fields-grid .form-group:has(textarea) {
+    grid-column: 1 / -1;
+}
+
+.generated-fields-grid .form-group textarea {
+    width: 100%;
+    min-height: 65px;
+    height: 65px;
+}
+
+/* Checkbox takes full row */
+.generated-fields-grid .checkbox-group {
+    grid-column: 1 / -1;
+    margin-bottom: 0 !important
+}
+
+/* Forgot password/link */
+.generated-fields-grid .generated-link {
+    grid-column: 1 / -1;
+}
+
+/* Login/Register/Submit button */
+.generated-fields-grid .dynamic-button-wrapper {
+    grid-column: 1 / -1;
+}
+
+/* Range field needs more horizontal room */
+.generated-fields-grid .form-group:has(input[type="range"]) {
+    grid-column: 1 / -1;
+}
+
+/* =========================================
+   FINAL RESPONSIVE OVERRIDE
+   MUST STAY AT VERY BOTTOM OF THIS CSS FILE
+========================================= */
+/* =========================================
+   MOBILE / TABLET RESPONSIVE
+========================================= */
+
+@media screen and (max-width: 600px) {
+
+    html,
+    body,
+    #root {
+        width: 100%;
+        height: auto !important;
+        min-height: 100%;
+        overflow-x: hidden;
+        overflow-y: auto !important;
+    }
+
+    /* MAIN PAGE */
+
+    .generated-page {
+        width: 100% !important;
+
+        height: auto !important;
+        min-height: 100vh !important;
+
+        padding: 18px 12px !important;
+
+        display: block !important;
+
+        overflow: visible !important;
+
+        background-size: cover;
+        background-position: center;
+    }
+
+
+    /* MAIN CONTAINER */
+
+    .generated-container {
+        width: 100% !important;
+        max-width: 420px !important;
+
+        height: auto !important;
+        min-height: 0 !important;
+
+        margin: 0 auto !important;
+
+        display: flex !important;
+
+        /* IMPORTANT:
+           desktop left/right becomes mobile top/bottom
+        */
+        flex-direction: column !important;
+
+        border-radius: 18px !important;
+
+        overflow: hidden !important;
+    }
+
+
+    /* =========================================
+       BUSINESS CARD - TOP
+    ========================================= */
+
+    .generated-container .business-card {
+        width: 100% !important;
+
+        height: auto !important;
+        min-height: 0 !important;
+
+        flex: none !important;
+
+        padding: 22px 18px !important;
+
+        /* REMOVE INTERNAL SCROLL */
+        overflow: visible !important;
+    }
+
+
+    .back-btn {
+        margin: 0 0 10px 0 !important;
+    }
+
+
+    .business-title {
+        font-size: 30px !important;
+        line-height: 1.15 !important;
+
+        margin: 5px 0 10px !important;
+    }
+
+
+    .business-desc {
+        font-size: 12px !important;
+        line-height: 1.5 !important;
+
+        margin: 5px 0 !important;
+    }
+
+
+    .info-block {
+        margin-top: 14px !important;
+
+        font-size: 13px !important;
+    }
+
+
+    .info-block h3,
+    .business-users h3 {
+        font-size: 15px !important;
+
+        margin-bottom: 5px !important;
+    }
+
+
+    /* USER CHIPS */
+
+    .business-users {
+        margin-top: 12px !important;
+        margin-bottom: 8px !important;
+    }
+
+
+    .user-chip {
+        display: inline-block !important;
+
+        padding: 5px 9px !important;
+
+        margin: 3px 2px !important;
+
+        font-size: 10px !important;
+
+        border-radius: 15px !important;
+    }
+
+
+    /* FEATURES */
+
+    .feature-card {
+        margin-top: 12px !important;
+    }
+
+
+    .feature-card h3 {
+        font-size: 14px !important;
+
+        margin-bottom: 3px !important;
+    }
+
+
+    .feature-card p {
+        font-size: 11px !important;
+        line-height: 1.5 !important;
+    }
+
+
+    /* STATISTICS */
+
+    .stats {
+        margin-top: 12px !important;
+    }
+
+
+    .stats h2 {
+        font-size: 19px !important;
+
+        margin-top: 10px !important;
+        margin-bottom: 0 !important;
+    }
+
+
+    .stats p {
+        font-size: 11px !important;
+    }
+
+
+    /* =========================================
+       GENERATED FORM - BOTTOM
+    ========================================= */
+
+    .generated-container .generated-card {
+        width: 100% !important;
+
+        height: auto !important;
+        min-height: 0 !important;
+
+        flex: none !important;
+
+        padding: 24px 18px 30px !important;
+
+        /* REMOVE INTERNAL SCROLL */
+        overflow: visible !important;
+    }
+
+
+    .generated-card h1 {
+        font-size: 26px !important;
+        line-height: 1.2 !important;
+
+        margin: 0 0 5px !important;
+    }
+
+
+    .generated-subtitle {
+        font-size: 11px !important;
+
+        margin-bottom: 18px !important;
+    }
+
+
+    /* =========================================
+       FORM GRID
+       2 FIELDS PER ROW
+    ========================================= */
+
+    .generated-fields-grid {
+        width: 100% !important;
+
+        display: grid !important;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr)) !important;
+
+        column-gap: 10px !important;
+        row-gap: 12px !important;
+
+        align-items: start !important;
+    }
+
+
+    .generated-fields-grid .form-group {
+        width: 100% !important;
+
+        min-width: 0 !important;
+
+        margin: 0 !important;
+    }
+
+
+    /* LABEL */
+
+    .generated-fields-grid .form-group label {
+        display: block !important;
+
+        margin-bottom: 5px !important;
+
+        font-size: 10px !important;
+        font-weight: 600 !important;
+
+        white-space: normal !important;
+    }
+
+
+    /* INPUTS */
+
+    .generated-fields-grid .form-group input,
+    .generated-fields-grid .form-group select {
+        width: 100% !important;
+        min-width: 0 !important;
+
+        height: 38px !important;
+
+        padding: 7px 8px !important;
+
+        font-size: 10px !important;
+
+        border-radius: 8px !important;
+    }
+
+
+    /* Prevent inputs from breaking grid */
+
+    .generated-fields-grid input,
+    .generated-fields-grid select,
+    .generated-fields-grid textarea {
+        max-width: 100% !important;
+
+        box-sizing: border-box !important;
+    }
+
+
+    /* =========================================
+       TEXTAREA / ADDRESS
+       FULL ROW
+    ========================================= */
+
+    .generated-fields-grid .form-group:has(textarea) {
+        grid-column: 1 / -1 !important;
+    }
+
+
+    .generated-fields-grid .form-group textarea {
+        width: 100% !important;
+
+        height: 60px !important;
+        min-height: 60px !important;
+
+        padding: 8px 9px !important;
+
+        font-size: 10px !important;
+
+        resize: none !important;
+    }
+
+
+    /* =========================================
+       SPECIAL FULL-WIDTH ITEMS
+    ========================================= */
+
+    .generated-fields-grid .checkbox-group {
+        grid-column: 1 / -1 !important;
+
+        width: 100% !important;
+
+        margin: 2px 0 !important;
+
+        font-size: 10px !important;
+    }
+
+
+    .generated-fields-grid .generated-link {
+        grid-column: 1 / -1 !important;
+
+        width: 100% !important;
+    }
+
+
+    .generated-fields-grid .dynamic-button-wrapper {
+        grid-column: 1 / -1 !important;
+
+        width: 100% !important;
+    }
+
+
+    .generated-fields-grid
+    .form-group:has(input[type="range"]) {
+        grid-column: 1 / -1 !important;
+    }
+
+
+    /* SUBMIT BUTTON */
+
+    .submit-btn {
+        width: 100% !important;
+
+        height: 42px !important;
+
+        margin-top: 8px !important;
+
+        font-size: 12px !important;
+    }
+}

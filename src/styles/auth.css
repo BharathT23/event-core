@@ -1,0 +1,332 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+html,
+body,
+#root{
+    width:100%;
+    height:100%;
+}
+
+
+.auth-page{
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:30px;
+
+    background:url("../assets/images/background.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.auth-card{
+    width:78%;
+    height:84vh;
+
+    display:flex;
+
+    border-radius:25px;
+    overflow:hidden;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.45);
+}
+
+
+.left-panel{
+    flex:1;
+
+    background:#252f67;
+    color:white;
+
+    padding:28px 34px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
+}
+
+.top-bar{
+    margin-bottom:15px;
+}
+
+.back-btn{
+    background:transparent;
+    border:1px solid rgba(255,255,255,.25);
+    color:white;
+
+    padding:8px 18px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.back-btn:hover{
+    background:white;
+    color:#252f67;
+}
+
+.badge{
+
+    display:inline-block;
+
+    width:fit-content;
+
+    padding:6px 18px;
+
+    margin-bottom:18px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.10);
+
+    font-size:12px;
+
+    letter-spacing:5px;
+
+}
+
+.left-panel h1{
+
+    font-size:40px;
+
+    line-height:1.2;
+
+    color:#6f53ff;
+
+    margin-bottom:18px;
+
+}
+
+.left-panel p{
+
+    font-size:15px;
+
+    line-height:24px;
+
+    color:#ececec;
+
+    margin-bottom:18px;
+
+}
+
+.feature-card{
+
+    margin-top: 15px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:14px;
+
+    padding:15px 18px;
+
+    margin-bottom:14px;
+
+}
+
+.feature-card h3{
+
+    font-size:20px;
+
+    margin-bottom:6px;
+
+}
+
+.feature-card p{
+
+    font-size:13px;
+
+    color:#d7d7d7;
+
+    margin:0;
+
+}
+.stats{
+
+    margin-top:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    text-align:center;
+
+    margin-bottom: 30px;
+
+    justify-content: space-evenly;
+
+
+}
+
+.stats h2{
+
+    color:#ffb400;
+
+    font-size:28px;
+
+}
+
+.stats span{
+
+    font-size:13px;
+
+    color:white;
+
+}
+
+.right-panel{
+
+    flex:1;
+
+    background:#edf2fa;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    padding:50px;
+
+}
+
+.right-panel h1{
+
+    color:#26324b;
+
+    font-size:55px;
+
+    margin-bottom:10px;
+
+}
+
+.right-panel p{
+
+    color:#666;
+
+    margin-bottom:25px;
+
+}
+
+.right-panel input{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:15px;
+
+    margin-bottom:18px;
+
+}
+
+.right-panel button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-size:17px;
+
+    background:linear-gradient(90deg,#5a3cf5,#8d3dff);
+
+    transition:.3s;
+}
+
+.right-panel button:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 20px rgba(90,60,245,.35);
+
+}
+.time-slot{
+    width:100%;
+
+    padding:15px;
+
+    border: none;
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:15px;
+
+    margin-bottom:18px;
+}
+
+.feature-list{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.feature-card{
+
+    transition:
+        transform .6s ease,
+        opacity .6s ease;
+
+}
+
+.feature-card.slide-up{
+
+    transform:translateY(-30px);
+
+    opacity:0;
+
+}
+
+.feature-card.slide-down{
+
+    transform:translateY(30px);
+
+    opacity:0;
+
+}
+.feature-card{
+    transition:
+        transform .35s ease,
+        opacity .35s ease;
+}
+
+.slide-up{
+    transform:translateY(-25px);
+    opacity:0;
+}
+
+.slide-down{
+    transform:translateY(25px);
+    opacity:0;
+}
